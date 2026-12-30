@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-or-later,,,,,,,,,,,
+# The campaign's own sounds. The recordings are made by tools/propaganda.py; the rest are CoD4's files.,,,,,,,,,,,
+name,file,vol_min,vol_max,pitch_min,pitch_max,dist_min,dist_max,channel,type,loop,loadspec
+ger_radio_koeniggraetzer,ger/koeniggraetzer.wav,0.6,0.6,1,1,90,900,element,,looping,ger_bunker ger_nordlicht ger_base211
+ger_radio_alte_kameraden,ger/alte_kameraden.wav,0.6,0.6,1,1,90,900,element,,looping,ger_eule
+ger_radio_hidden,ger/alte_kameraden.wav,0.7,0.7,1,1,60,520,element,,looping,ger_bunker
+ger_radio_announcer,ger/announcer.wav,0.6,0.6,1,1,90,900,element,,looping,ger_bunker ger_nachtlicht
+ger_radio_sportpalast,ger/sportpalast.wav,0.7,0.7,1,1,140,1300,element,,looping,ger_bunker
+ger_radio_click,weapons/foley/mrk_heartbeat_01.wav,0.4,0.4,1.8,1.8,60,400,element,,,ger_bunker ger_eule ger_nordlicht ger_base211 ger_nachtlicht ger_tunguska
+ger_slip_in,user_interface/ui_camera_whoosh_in4.wav,0.7,0.7,0.6,0.6,500,5000,local,,,ger_eule ger_nordlicht ger_base211 ger_nachtlicht ger_tunguska
+ger_slip_out,user_interface/ui_camera_whoosh_in4.wav,0.5,0.5,1.1,1.1,500,5000,local,,,ger_eule ger_nordlicht ger_base211 ger_nachtlicht ger_tunguska
+ger_blitz_fire,ger/blitz_fire.wav,0.9,0.9,0.95,1.05,500,6000,weapon,,,ger_bunker ger_nordlicht ger_base211 ger_nachtlicht
+ger_blitz_hit,ger/blitz_hit.wav,0.8,0.8,0.9,1.1,200,3000,weapon,,,ger_bunker ger_nordlicht ger_base211 ger_nachtlicht ger_tunguska
+ger_siren,amb_emitters/emt_icmb_missile_alarm.wav,0.5,0.5,1,1,400,4000,element,streamed,,ger_nordlicht ger_eule ger_tunguska
+ger_rocket,level/scn_icbm_launch_stereo1.wav,1,1,1,1,4000,20000,local2,streamed,,ger_nordlicht

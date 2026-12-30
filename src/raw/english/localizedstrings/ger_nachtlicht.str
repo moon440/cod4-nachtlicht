@@ -1,0 +1,201 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Mission 6 of the German campaign. The people and the detachment are invented."
+
+REFERENCE           INTRO_TITLE
+LANG_ENGLISH        "Nachtlicht"
+
+REFERENCE           INTRO_PLACE
+LANG_ENGLISH        "Berlin - 30 April 1945, one hour earlier"
+
+REFERENCE           INTRO_WHO
+LANG_ENGLISH        "Feldwebel Anton Keller, for the second time"
+
+REFERENCE           START_STATION
+LANG_ENGLISH        "Station"
+
+REFERENCE           START_WALL
+LANG_ENGLISH        "Wall"
+
+REFERENCE           START_CHOICE
+LANG_ENGLISH        "Choice"
+
+REFERENCE           OBJ_STATION
+LANG_ENGLISH        "Go through the tunnel to the railway station."
+
+REFERENCE           OBJ_CHARGES
+LANG_ENGLISH        "Set the three charges, in any order: transformer, siding, machine."
+
+REFERENCE           OBJ_BACK
+LANG_ENGLISH        "Run! Back to the laboratory!"
+
+REFERENCE           OBJ_WALL
+LANG_ENGLISH        "Climb the hidden stair, alone."
+
+REFERENCE           OBJ_BATTERY
+LANG_ENGLISH        "Cut the battery in the switchboard room. Nobody may see you."
+
+REFERENCE           OBJ_ENGINE
+LANG_ENGLISH        "Go back and put the generator out."
+
+REFERENCE           OBJ_BEHIND
+LANG_ENGLISH        "Get behind the wall before you come in."
+
+REFERENCE           OBJ_DOWN
+LANG_ENGLISH        "Go down to the machine."
+
+REFERENCE           OBJ_CHOICE
+LANG_ENGLISH        "Step into the machine, or break it at the panel."
+
+REFERENCE           HINT_CHARGE
+LANG_ENGLISH        "Press^3 &&1 ^7to place the charge"
+
+REFERENCE           HINT_WALL
+LANG_ENGLISH        "Press^3 &&1 ^7to open the wall"
+
+REFERENCE           HINT_BATTERY
+LANG_ENGLISH        "Press^3 &&1 ^7to cut the battery"
+
+REFERENCE           HINT_ENGINE
+LANG_ENGLISH        "Press^3 &&1 ^7to put the generator out"
+
+REFERENCE           HINT_BREAK
+LANG_ENGLISH        "Press^3 &&1 ^7to break the machine"
+
+REFERENCE           FUSE
+LANG_ENGLISH        "Charges: "
+
+REFERENCE           COMING
+LANG_ENGLISH        "You come in: "
+
+REFERENCE           BURIED
+LANG_ENGLISH        "The station came down, and you were still in it."
+
+REFERENCE           MET
+LANG_ENGLISH        "The door opened, and you stood facing yourself."
+
+REFERENCE           SEEN
+LANG_ENGLISH        "Somebody turned round and saw you. There was nobody left to be Keller twice."
+
+REFERENCE           REUTER
+LANG_ENGLISH        "Captain Reuter"
+
+REFERENCE           BEHIND
+LANG_ENGLISH        "Captain Reuter, through the door"
+
+REFERENCE           LINDNER
+LANG_ENGLISH        "Lindner"
+
+REFERENCE           MATTHES
+LANG_ENGLISH        "Matthes"
+
+REFERENCE           VOGT
+LANG_ENGLISH        "Vogt"
+
+REFERENCE           HALVARD
+LANG_ENGLISH        "Dr. Halvard"
+
+REFERENCE           BERLIN
+LANG_ENGLISH        "Berlin"
+
+REFERENCE           L_ARRIVE_1
+LANG_ENGLISH        "You are early, Feldwebel. Upstairs you are still holding the garden."
+
+REFERENCE           L_ARRIVE_2
+LANG_ENGLISH        "Then nobody goes upstairs. I have no wish to take orders from myself."
+
+REFERENCE           L_ARRIVE_3
+LANG_ENGLISH        "They have a machine of their own, at the railway station. That is how they are always there first."
+
+REFERENCE           L_TUNNEL
+LANG_ENGLISH        "Boots in the tunnel! They are early too!"
+
+REFERENCE           L_BATTERY
+LANG_ENGLISH        "First the battery, or the lamps burn on. The switchboard room, across the passage. Quietly."
+
+REFERENCE           L_SELF
+LANG_ENGLISH        "That was me at the steel door. I remember now: a draught at my back, and I did not turn round."
+
+REFERENCE           L_STATION_1
+LANG_ENGLISH        "We go to them this time. Through the tunnel, and take every charge we have."
+
+REFERENCE           L_STATION_2
+LANG_ENGLISH        "Look at that. Planks and stolen wire, but it turns. They have a Bell of their own."
+
+REFERENCE           L_STATION_3
+LANG_ENGLISH        "Three charges, Keller: the transformer, the siding, the machine. We keep them off you."
+
+REFERENCE           L_PLANT_1
+LANG_ENGLISH        "They come down the rails, from the west!"
+
+REFERENCE           L_PLANT_2
+LANG_ENGLISH        "They step right out of it! Hurry, before that thing brings a whole army!"
+
+REFERENCE           L_RUN
+LANG_ENGLISH        "That was the last one! Back, all of you, before the roof comes down!"
+
+REFERENCE           L_BLOWN
+LANG_ENGLISH        "That rock will hold them for an hour. I know it, because in an hour they are here again."
+
+REFERENCE           L_ALONE_1
+LANG_ENGLISH        "One thing more, and you do it alone. There are two of each of us in this house."
+
+REFERENCE           L_ALONE_2
+LANG_ENGLISH        "At this hour the light goes out upstairs. I have always wondered who did that."
+
+REFERENCE           L_WALL
+LANG_ENGLISH        "I know this stair. This time I know what is on the other side of the wall."
+
+REFERENCE           L_DOOR_1
+LANG_ENGLISH        "They have broken through the ministry cellar. Hold this passage!"
+
+REFERENCE           L_DOOR_2
+LANG_ENGLISH        "The diesel is out. Keller, get it running. Not for the lights. Just do it."
+
+REFERENCE           L_DOOR_3
+LANG_ENGLISH        "He is coming. I am coming. Back behind the wall!"
+
+REFERENCE           L_SHUT
+LANG_ENGLISH        "Three years I guarded this engine. In a minute I shall push that wall and wonder who built it."
+
+REFERENCE           L_CHOICE_1
+LANG_ENGLISH        "1938. Somebody has to lie beside it, or nobody ever finds it. You have read the name on the disc."
+
+REFERENCE           L_CHOICE_2
+LANG_ENGLISH        "Or you break it, here and now, and we see what a second of May looks like. I give no order, Keller."
+
+REFERENCE           L_CHOICE_3
+LANG_ENGLISH        "All my life somebody gave the order. Now that I want one, there is none."
+
+REFERENCE           L_BELL_1
+LANG_ENGLISH        "Snow, and a ridge I knew, and nobody on it yet."
+
+REFERENCE           L_BELL_2
+LANG_ENGLISH        "I drew a K wherever he would have to look, the man who comes after me. The chalk lasted just long enough."
+
+REFERENCE           L_BELL_3
+LANG_ENGLISH        "Then I lay down beside it and held my breath. It is not dying. It is only waiting to be found."
+
+REFERENCE           L_BREAK_1
+LANG_ENGLISH        "The rings stood still. It was so quiet that I heard my watch."
+
+REFERENCE           L_BREAK_2
+LANG_ENGLISH        "Upstairs a man who is me pushed at a wall, and behind it was only a wall."
+
+REFERENCE           L_BREAK_3
+LANG_ENGLISH        "Then came the first of May, and the second. Nobody had written those days down before me."
+
+REFERENCE           L_BERLIN
+LANG_ENGLISH        "The garrison surrendered on 2 May 1945. No list of it names a Detachment Nachtlicht."
+
+REFERENCE           L_FILE_1
+LANG_ENGLISH        "Moscow, 1929: 'Found on the Tunguska, eleven metres down. It was already turning when we dug it out.'"
+
+REFERENCE           L_FILE_2
+LANG_ENGLISH        "Halvard's notebook: 'K. comes out on the 30th, an hour early. Do not mention it to the other one.'"
+
+REFERENCE           L_ROOM
+LANG_ENGLISH        "A box of chalk, one piece gone. So this is where I take it from."
+
+ENDMARKER

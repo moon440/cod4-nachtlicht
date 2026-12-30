@@ -1,0 +1,3 @@
+COD4=C:/Program Files (x86)/Steam/steamapps/common/Call of Duty 4
+WAW=C:/Program Files (x86)/Steam/steamapps/common/Call of Duty World at War
+FFMPEG=ffmpeg

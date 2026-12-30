@@ -1,0 +1,14 @@
+# Game files, official tools, and everything converted from them stay out.
+/dl/
+/dump/
+/game/
+/lists/
+/mod/
+/modtools/
+/oat/
+/scan/
+/templates/
+__pycache__/
+/dump_export/
+/radtrans.bin
+/conv/

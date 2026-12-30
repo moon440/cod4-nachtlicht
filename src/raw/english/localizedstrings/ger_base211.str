@@ -1,0 +1,168 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Mission 4 of the German campaign. The people and the detachment are invented."
+
+REFERENCE           INTRO_TITLE
+LANG_ENGLISH        "Station 211"
+
+REFERENCE           INTRO_PLACE
+LANG_ENGLISH        "Neuschwabenland, Antarctica - February 1952"
+
+REFERENCE           INTRO_WHO
+LANG_ENGLISH        "Feldwebel Anton Keller, Detachment Nachtlicht"
+
+REFERENCE           START_STORM
+LANG_ENGLISH        "Storm"
+
+REFERENCE           START_ICE
+LANG_ENGLISH        "Ice"
+
+REFERENCE           START_HANGAR
+LANG_ENGLISH        "Hangar"
+
+REFERENCE           START_DISC
+LANG_ENGLISH        "Disc"
+
+REFERENCE           OBJ_BOARD
+LANG_ENGLISH        "Climb into the disc."
+
+REFERENCE           OBJ_BURN
+LANG_ENGLISH        "Burn the three machines on the ice."
+
+REFERENCE           CONTROLS
+LANG_ENGLISH        "It flies where you look. Fire: lightning. Aim: hold it still."
+
+REFERENCE           GATE
+LANG_ENGLISH        "Their gate opens in: "
+
+REFERENCE           TOO_LATE
+LANG_ENGLISH        "Their gate opened before yours. Leave the trucks and burn the machines."
+
+REFERENCE           OBJ_MESS
+LANG_ENGLISH        "Reach the huts."
+
+REFERENCE           OBJ_LOG
+LANG_ENGLISH        "Read the log in the mess hut."
+
+REFERENCE           OBJ_GUN
+LANG_ENGLISH        "Hold the huts. The gun faces west."
+
+REFERENCE           OBJ_DOWN
+LANG_ENGLISH        "Go down into the ice."
+
+REFERENCE           OBJ_DOCTOR
+LANG_ENGLISH        "Find whoever keeps the lamps burning."
+
+REFERENCE           OBJ_SIGN
+LANG_ENGLISH        "Sign the order."
+
+REFERENCE           HINT_LOG
+LANG_ENGLISH        "Press^3 &&1 ^7to read the log"
+
+REFERENCE           HINT_SIGN
+LANG_ENGLISH        "Press^3 &&1 ^7to sign the order"
+
+REFERENCE           HINT_BOARD
+LANG_ENGLISH        "Press^3 &&1 ^7to climb in"
+
+REFERENCE           REUTER
+LANG_ENGLISH        "Captain Reuter"
+
+REFERENCE           LINDNER
+LANG_ENGLISH        "Lindner"
+
+REFERENCE           MATTHES
+LANG_ENGLISH        "Matthes"
+
+REFERENCE           VOGT
+LANG_ENGLISH        "Vogt"
+
+REFERENCE           HALVARD
+LANG_ENGLISH        "Dr. Halvard"
+
+REFERENCE           L_ICE_1
+LANG_ENGLISH        "Everyone here? Good. Now find me something with walls round it, before we freeze standing up."
+
+REFERENCE           L_ICE_2
+LANG_ENGLISH        "Huts ahead, Captain, a mast, a lamp. And a march on the radio. Somebody is at home."
+
+REFERENCE           L_HUT_1
+LANG_ENGLISH        "Nobody. Five plates on the table, a name at each. Captain, these are our names."
+
+REFERENCE           L_HUT_2
+LANG_ENGLISH        "The soup is frozen. They left in a hurry. We left in a hurry. Keller, there is a log."
+
+REFERENCE           L_LOG_1
+LANG_ENGLISH        "My own hand. 'They come out of the storm at four, from the west, then from the south.'"
+
+REFERENCE           L_LOG_2
+LANG_ENGLISH        "It is five minutes to four."
+
+REFERENCE           L_STORM_1
+LANG_ENGLISH        "There, in the snow! Put your Vampir on, Keller, it sees them before they see you!"
+
+REFERENCE           L_STORM_2
+LANG_ENGLISH        "And now from the south, as it is written. This time we do not wait for them. Down, all of you!"
+
+REFERENCE           L_DOWN
+LANG_ENGLISH        "Last line in the log: 'The stair is behind the ice door. He is still down there, and he is angry.'"
+
+REFERENCE           L_HANGAR_1
+LANG_ENGLISH        "God in heaven. Does that fly?"
+
+REFERENCE           L_HANGAR_2
+LANG_ENGLISH        "It did, once. It came back the day before it left. Since then I keep it chained to the floor."
+
+REFERENCE           L_HANGAR_3
+LANG_ENGLISH        "How young you are, Keller. So you have not signed yet. The order is on my desk. Works Nordlicht, 1944."
+
+REFERENCE           L_SIGN_1
+LANG_ENGLISH        "If I do not sign it, the rocket never flies, and we never come here. Then who is standing here?"
+
+REFERENCE           L_SIGN_2
+LANG_ENGLISH        "You asked that the last time too. Then you signed."
+
+REFERENCE           L_SIGN_3
+LANG_ENGLISH        "Good. In 1944 I shall curse you for it. And now hear that: they have found the ice road."
+
+REFERENCE           L_DISC_1
+LANG_ENGLISH        "Three machines of theirs stand out there on the ice. While they run, ours stays shut."
+
+REFERENCE           L_DISC_2
+LANG_ENGLISH        "Then somebody goes up and puts them out. Keller, get into that thing."
+
+REFERENCE           L_DISC_3
+LANG_ENGLISH        "It flies where the man inside looks. I never built that. It has only ever waited for you."
+
+REFERENCE           L_AIR_1
+LANG_ENGLISH        "We hear you, Keller! Everything on the ice out there is theirs. Burn it!"
+
+REFERENCE           L_ONE
+LANG_ENGLISH        "One of them is out! The Bell has begun to turn. Two more!"
+
+REFERENCE           L_TWO
+LANG_ENGLISH        "Two! They have rockets under the canvas. Do not fly straight, Keller!"
+
+REFERENCE           L_ENTER
+LANG_ENGLISH        "It is open. Berlin, the thirtieth of April. One of you will have to go further than that. I am sorry."
+
+REFERENCE           L_END_1
+LANG_ENGLISH        "That is not Berlin. Trees come up out of the dark, and every one of them points away from me."
+
+REFERENCE           L_END_2
+LANG_ENGLISH        "The wireless hums, and nobody answers. Then the ground is there."
+
+REFERENCE           L_FILE_1
+LANG_ENGLISH        "Weather log, 1947. American ships off the ice, thirteen of them. They looked, and they turned back."
+
+REFERENCE           L_FILE_2
+LANG_ENGLISH        "Station roll: five men arrived. Beside four names a date of death. Beside mine it only says: went back."
+
+REFERENCE           L_FILE_3
+LANG_ENGLISH        "A letter, never sent: 'Somebody has to lie beside it in 1938, or nobody ever finds it. A. Keller.'"
+
+REFERENCE           L_ROOM
+LANG_ENGLISH        "A sixth bed, slept in. We were always five. And on the wall that K again, in my hand."
+
+ENDMARKER

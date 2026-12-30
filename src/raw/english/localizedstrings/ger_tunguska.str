@@ -1,0 +1,93 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Mission 5: Tunguska, 1929."
+
+REFERENCE           INTRO_TITLE
+LANG_ENGLISH        "Eleven metres down"
+
+REFERENCE           INTRO_PLACE
+LANG_ENGLISH        "Tunguska, Siberia - October 1929"
+
+REFERENCE           INTRO_WHO
+LANG_ENGLISH        "Feldwebel Anton Keller, alone"
+
+REFERENCE           START_OUTPOST
+LANG_ENGLISH        "Outpost"
+
+REFERENCE           START_SHAFT
+LANG_ENGLISH        "Shaft"
+
+REFERENCE           START_PIT
+LANG_ENGLISH        "Pit"
+
+REFERENCE           OBJ_OUTPOST
+LANG_ENGLISH        "Get into the outpost. Nobody may know you were here."
+
+REFERENCE           OBJ_LOG
+LANG_ENGLISH        "Read the log in the commander's hut."
+
+REFERENCE           OBJ_PIT
+LANG_ENGLISH        "Find the stair into the pit."
+
+REFERENCE           OBJ_RING
+LANG_ENGLISH        "Take a ring out of their machine."
+
+REFERENCE           HINT_LOG
+LANG_ENGLISH        "Press^3 &&1 ^7to read the log"
+
+REFERENCE           HINT_RING
+LANG_ENGLISH        "Press^3 &&1 ^7to take the ring"
+
+REFERENCE           LIGHT
+LANG_ENGLISH        "The small square: bright, you stand in the light; dark, they see you half as far."
+
+REFERENCE           COMMANDER
+LANG_ENGLISH        "The commander"
+
+REFERENCE           L_WAKE_1
+LANG_ENGLISH        "No Reuter, no Vogt. The disc came down among the trees, and the rifle went with it."
+
+REFERENCE           L_WAKE_2
+LANG_ENGLISH        "Every trunk lies the same way, as if combed. Something burst over this forest, years ago."
+
+REFERENCE           L_DARK
+LANG_ENGLISH        "They have lamps, and I have the dark. A lamp is only glass. But somebody will come and look."
+
+REFERENCE           L_OUTPOST
+LANG_ENGLISH        "Soldiers, not scholars. The professor drains his bog in the next valley. This pit is on no map."
+
+REFERENCE           L_LOG_1
+LANG_ENGLISH        "'It was turning when we dug it out. It does not stop. The men hear their own names in it.'"
+
+REFERENCE           L_LOG_2
+LANG_ENGLISH        "And on the last page: 'A German will come for the ring. Let him think that nobody saw him.'"
+
+REFERENCE           L_ALARM
+LANG_ENGLISH        "Seen. Away from the lamps, and flat on the ground, until they stop looking."
+
+REFERENCE           L_PIT
+LANG_ENGLISH        "There it turns, brass and clean. The same as ours. Or the same one."
+
+REFERENCE           L_COM_1
+LANG_ENGLISH        "I heard you at the fence, German. Take it. It stands in the log, so somebody has to."
+
+REFERENCE           L_COM_2
+LANG_ENGLISH        "We shall build a new one, out of planks if we must. Go. You are late for Berlin."
+
+REFERENCE           L_END_1
+LANG_ENGLISH        "He did not shoot. He held the lamp for me, like a man who sees a guest to the door."
+
+REFERENCE           L_END_2
+LANG_ENGLISH        "Concrete again. Shelling overhead, and the diesel running. This time I know what is behind the wall."
+
+REFERENCE           L_FILE_1
+LANG_ENGLISH        "A letter to the professor: 'You will find a tree stump in your bog. Kindly go on digging there.'"
+
+REFERENCE           L_FILE_2
+LANG_ENGLISH        "Shift list of the pit. Nine names are crossed out. Beside each stands: 'came back older'."
+
+REFERENCE           L_ROOM
+LANG_ENGLISH        "A bed of straw, a German coat, a piece of chalk. So I was here for longer than one night."
+
+ENDMARKER

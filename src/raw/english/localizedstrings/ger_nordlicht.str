@@ -1,0 +1,204 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Mission 3: Works Nordlicht, 1944."
+
+REFERENCE           INTRO_TITLE
+LANG_ENGLISH        "Works Nordlicht"
+
+REFERENCE           INTRO_PLACE
+LANG_ENGLISH        "Under the mountain - August 1944"
+
+REFERENCE           INTRO_WHO
+LANG_ENGLISH        "Feldwebel Anton Keller, Detachment Nachtlicht"
+
+REFERENCE           START_HALL
+LANG_ENGLISH        "Hall A"
+
+REFERENCE           START_ROCKETS
+LANG_ENGLISH        "Rockets"
+
+REFERENCE           START_LAUNCH
+LANG_ENGLISH        "Launch"
+
+REFERENCE           START_ESCAPE
+LANG_ENGLISH        "Escape"
+
+REFERENCE           OBJ_BLITZ
+LANG_ENGLISH        "Search the office."
+
+REFERENCE           OBJ_HALL
+LANG_ENGLISH        "Go into the hall."
+
+REFERENCE           OBJ_WAGON
+LANG_ENGLISH        "Climb onto the wagon."
+
+REFERENCE           OBJ_RIDE
+LANG_ENGLISH        "Ride through the hall. Shoot the fuel barrels off the rails."
+
+REFERENCE           OBJ_STORES
+LANG_ENGLISH        "Go through the cross hall."
+
+REFERENCE           OBJ_SHIFT
+LANG_ENGLISH        "Open the gate for the night shift."
+
+REFERENCE           OBJ_B
+LANG_ENGLISH        "Get through the rocket hall."
+
+REFERENCE           OBJ_LAUNCH
+LANG_ENGLISH        "Find Dr. Halvard in the launch chamber."
+
+REFERENCE           OBJ_CONSOLE
+LANG_ENGLISH        "Start the pumps at the console."
+
+REFERENCE           OBJ_VALVES
+LANG_ENGLISH        "Open the five fuel valves before the tanks burst."
+
+REFERENCE           OBJ_OUT
+LANG_ENGLISH        "Get out of the mountain before it lights!"
+
+REFERENCE           HINT_BLITZ
+LANG_ENGLISH        "Press^3 &&1 ^7to take the Blitzgewehr"
+
+REFERENCE           HINT_WAGON
+LANG_ENGLISH        "Press^3 &&1 ^7to climb onto the wagon"
+
+REFERENCE           HINT_VALVE
+LANG_ENGLISH        "Press^3 &&1 ^7to open the valve"
+
+REFERENCE           HINT_SHIFT
+LANG_ENGLISH        "Press^3 &&1 ^7to open the gate"
+
+REFERENCE           HINT_CONSOLE
+LANG_ENGLISH        "Press^3 &&1 ^7to start the pumps"
+
+REFERENCE           TANKS
+LANG_ENGLISH        "The tanks burst in: "
+
+REFERENCE           BURST
+LANG_ENGLISH        "The tanks burst before the last valve was open."
+
+REFERENCE           IGNITION
+LANG_ENGLISH        "Ignition: "
+
+REFERENCE           BURNT
+LANG_ENGLISH        "The rocket lit while you were still inside the mountain."
+
+REFERENCE           REUTER
+LANG_ENGLISH        "Captain Reuter"
+
+REFERENCE           LINDNER
+LANG_ENGLISH        "Lindner"
+
+REFERENCE           MATTHES
+LANG_ENGLISH        "Matthes"
+
+REFERENCE           VOGT
+LANG_ENGLISH        "Vogt"
+
+REFERENCE           HALVARD
+LANG_ENGLISH        "Dr. Halvard"
+
+REFERENCE           L_ARRIVE_1
+LANG_ENGLISH        "August 1944. Six years in one step. There is an office on the right, search it."
+
+REFERENCE           L_ARRIVE_2
+LANG_ENGLISH        "Rockets. This is where they build the rockets. I thought it was a story."
+
+REFERENCE           L_BLITZ
+LANG_ENGLISH        "It hums. A label on the stock, in Halvard's hand: 'Prototype 2. Keep out of puddles.'"
+
+REFERENCE           L_HALL_1
+LANG_ENGLISH        "A works wagon with a motor, and a machine gun on it. Keller, up you go! We walk behind."
+
+REFERENCE           L_HALL_2
+LANG_ENGLISH        "Russians! In the middle of Germany, in 1944!"
+
+REFERENCE           L_HALL_3
+LANG_ENGLISH        "They came through solid rock, the way we did. So Moscow has a machine of its own."
+
+REFERENCE           L_HALL_4
+LANG_ENGLISH        "The wall on the left! They are coming through the wall!"
+
+REFERENCE           L_BARRICADE
+LANG_ENGLISH        "They have blocked the rails! The barrels in front are full. Keller, shoot the barrels!"
+
+REFERENCE           L_BRAKE
+LANG_ENGLISH        "The brake! The brake does not hold! Keller, off, get off!"
+
+REFERENCE           L_STORES_1
+LANG_ENGLISH        "Shelves up to the roof. Tinned bread, lamp oil, blankets. Enough for years under this mountain."
+
+REFERENCE           L_STORES_2
+LANG_ENGLISH        "And every crate is addressed to Station 211. Where is that? There are only two hundred stations."
+
+REFERENCE           L_SHIFT_1
+LANG_ENGLISH        "The night shift is shut in behind the west gate, and the raid is coming their way. Open it, Keller!"
+
+REFERENCE           L_SHIFT_2
+LANG_ENGLISH        "Everybody out!"
+
+REFERENCE           L_SHIFT_3
+LANG_ENGLISH        "By the old tunnel, fitters and clerks and all of you! In an hour there is no mountain left!"
+
+REFERENCE           L_B_1
+LANG_ENGLISH        "Behind us! They are in the rocket hall!"
+
+REFERENCE           L_LAUNCH_1
+LANG_ENGLISH        "Keller. Six years late, or a year early? With you I never know."
+
+REFERENCE           L_LAUNCH_2
+LANG_ENGLISH        "The Bell will not open under this rock any more. So I have put its heart into that rocket."
+
+REFERENCE           L_LAUNCH_3
+LANG_ENGLISH        "And what is the target?"
+
+REFERENCE           L_LAUNCH_4
+LANG_ENGLISH        "None. It opens where the fuel runs out, straight above us. Be under the sky when it does."
+
+REFERENCE           L_LAUNCH_5
+LANG_ENGLISH        "The order carries your signature, Keller. The date on it is 1952. Go on, start the pumps."
+
+REFERENCE           L_VALVE_1
+LANG_ENGLISH        "The line has frozen! Five valves, all by hand! The first is in the north-east corner!"
+
+REFERENCE           L_VALVE_2
+LANG_ENGLISH        "Now the south-west corner! And they heard the pumps, they are in the south tunnel!"
+
+REFERENCE           L_VALVE_3
+LANG_ENGLISH        "The east wall, Keller! Mind the tunnel beside it!"
+
+REFERENCE           L_VALVE_4
+LANG_ENGLISH        "Back across, the north-west corner! It is climbing!"
+
+REFERENCE           L_VALVE_5
+LANG_ENGLISH        "The last one is on the tower, right under the rocket! Run!"
+
+REFERENCE           L_RUN
+LANG_ENGLISH        "It is lit! Forty-five seconds, then this mountain is a chimney. Run, the north tunnel!"
+
+REFERENCE           L_OUT_1
+LANG_ENGLISH        "There it goes. Eyes up!"
+
+REFERENCE           L_OUT_2
+LANG_ENGLISH        "It did not burst. The sky opened behind it, like a door."
+
+REFERENCE           L_END_1
+LANG_ENGLISH        "Ice, as far as I can see. Three thousand metres of it, and our flag already standing on top."
+
+REFERENCE           L_END_2
+LANG_ENGLISH        "A board beside the landing strip. Station 211. Somebody had chalked the date on it: 1952."
+
+REFERENCE           L_FILE_1
+LANG_ENGLISH        "Gyroscopes, bought in Ohio, paid from Zurich, December 1943. We had been at war for two years."
+
+REFERENCE           L_FILE_2
+LANG_ENGLISH        "Delivery note, Station 211: 'Five beds, five plates, five fur coats.' Dated eight years from now."
+
+REFERENCE           L_FILE_3
+LANG_ENGLISH        "Flight plan. Crew: one. Name: Keller, A. Under 'return' it says: see Berlin, 30 April 1945."
+
+REFERENCE           L_ROOM
+LANG_ENGLISH        "A photograph: the five of us, standing in snow. On the back: February 1952. It is 1944."
+
+ENDMARKER

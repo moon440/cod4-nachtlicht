@@ -1,0 +1,159 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Mission 1 of the German campaign. The people and the detachment are invented."
+
+REFERENCE           INTRO_TITLE
+LANG_ENGLISH        "Nachtlicht"
+
+REFERENCE           INTRO_PLACE
+LANG_ENGLISH        "Fuehrerbunker, Berlin - 30 April 1945"
+
+REFERENCE           INTRO_WHO
+LANG_ENGLISH        "Feldwebel Anton Keller, Detachment Nachtlicht"
+
+REFERENCE           OBJ_REPORT
+LANG_ENGLISH        "Report to Captain Reuter in the lower bunker."
+
+REFERENCE           OBJ_GARDEN
+LANG_ENGLISH        "Hold the garden exit."
+
+REFERENCE           OBJ_INSIDE
+LANG_ENGLISH        "Fall back into the bunker."
+
+REFERENCE           OBJ_LOUNGE
+LANG_ENGLISH        "Stop the Soviets coming through the ministry cellar."
+
+REFERENCE           OBJ_POWER
+LANG_ENGLISH        "Restart the generator."
+
+REFERENCE           OBJ_LAB
+LANG_ENGLISH        "Go down the hidden stair."
+
+REFERENCE           OBJ_PANEL
+LANG_ENGLISH        "Start the machine at the control panel."
+
+REFERENCE           OBJ_HOLD
+LANG_ENGLISH        "Defend the machine while it charges."
+
+REFERENCE           OBJ_ENTER
+LANG_ENGLISH        "Step into the machine."
+
+REFERENCE           HINT_GENERATOR
+LANG_ENGLISH        "Press^3 &&1 ^7to restart the generator"
+
+REFERENCE           HINT_PANEL
+LANG_ENGLISH        "Press^3 &&1 ^7to start the machine"
+
+REFERENCE           HINT_FILES
+LANG_ENGLISH        "Press^3 &&1 ^7to read the files"
+
+REFERENCE           CHARGE
+LANG_ENGLISH        "Charge: "
+
+REFERENCE           REUTER
+LANG_ENGLISH        "Captain Reuter"
+
+REFERENCE           LINDNER
+LANG_ENGLISH        "Lindner"
+
+REFERENCE           MATTHES
+LANG_ENGLISH        "Matthes"
+
+REFERENCE           HALVARD
+LANG_ENGLISH        "Dr. Halvard"
+
+REFERENCE           KELLER
+LANG_ENGLISH        "Keller"
+
+REFERENCE           FILES
+LANG_ENGLISH        "Archive"
+
+REFERENCE           L_WAKE
+LANG_ENGLISH        "Up, Keller. They are in the Tiergarten. Reuter wants everyone below."
+
+REFERENCE           L_ORDERS_1
+LANG_ENGLISH        "It is over, and everyone upstairs knows it. Our orders have not changed: nobody reaches the generator."
+
+REFERENCE           L_ORDERS_2
+LANG_ENGLISH        "Take the infrared sights and hold the garden exit. Buy me an hour. Do not ask me for what."
+
+REFERENCE           L_VAMPIR
+LANG_ENGLISH        "Smoke everywhere. Switch your Vampir on, you will see them before they see you."
+
+REFERENCE           L_MORE
+LANG_ENGLISH        "They are not going for the Chancellery. They are coming straight at us!"
+
+REFERENCE           L_INSIDE
+LANG_ENGLISH        "Enough! Everyone inside, I am dropping the gate!"
+
+REFERENCE           L_MINISTRY
+LANG_ENGLISH        "They have broken through the ministry cellar. Hold this passage!"
+
+REFERENCE           L_SPEECH
+LANG_ENGLISH        "That record from 1943. He asked whether we wanted total war. We all shouted yes."
+
+REFERENCE           L_POWER
+LANG_ENGLISH        "The diesel is out. Keller, get it running. Not for the lights. Just do it."
+
+REFERENCE           L_GATE
+LANG_ENGLISH        "No power, no gate. They will come down again in the dark. Hurry!"
+
+REFERENCE           L_PANEL
+LANG_ENGLISH        "The wall... Captain, there is a stair behind the wall."
+
+REFERENCE           L_SECRET
+LANG_ENGLISH        "Three years you guarded a radio plant. There never was a radio plant. Come down."
+
+REFERENCE           L_LAB_1
+LANG_ENGLISH        "So these are the men who kept my lights on. Do not touch the rings."
+
+REFERENCE           L_LAB_2
+LANG_ENGLISH        "We did not build it. We dug it up in the Owl Mountains, already running. All we ever did was feed it."
+
+REFERENCE           L_LAB_3
+LANG_ENGLISH        "Moscow has known since winter. That is what they came to Berlin for. Start it, Keller."
+
+REFERENCE           L_TUNNEL
+LANG_ENGLISH        "It needs time! They are in the railway tunnel, do not let them near it!"
+
+REFERENCE           L_ENTER
+LANG_ENGLISH        "It is open. It goes where it came from. If it stays here, they will have it by morning."
+
+REFERENCE           L_FILES_1
+LANG_ENGLISH        "Payments to Detachment Nachtlicht, 1938 to 1945. The account is in Zurich. Half the deposits are in dollars."
+
+REFERENCE           L_FILES_2
+LANG_ENGLISH        "Survey of the Owl Mountains, 1938: 'The machine is older than the rock around it.' Stamped: burn this."
+
+REFERENCE           L_FILES_3
+LANG_ENGLISH        "Radio plant. Three years on this door, and I never once heard a radio."
+
+REFERENCE           L_END_1
+LANG_ENGLISH        "There was no sound. Then there was snow, and a mountain I knew."
+
+REFERENCE           L_END_2
+LANG_ENGLISH        "The calendar in the guard hut said November. November 1938."
+
+REFERENCE           START_GARDEN
+LANG_ENGLISH        "Garden"
+
+REFERENCE           START_LOUNGE
+LANG_ENGLISH        "Lounge"
+
+REFERENCE           START_POWER
+LANG_ENGLISH        "Power"
+
+REFERENCE           START_LAB
+LANG_ENGLISH        "Laboratory"
+
+REFERENCE           START_BELL
+LANG_ENGLISH        "Machine"
+
+REFERENCE           L_ROOM
+LANG_ENGLISH        "A cot, a wireless, a rifle with a coil on it. Somebody meant to sit the war out in here."
+
+REFERENCE           L_FILE_1
+LANG_ENGLISH        "Duty roster, Detachment Nachtlicht, 1 May 1945. Five names. All are crossed out but one: yours."
+
+ENDMARKER

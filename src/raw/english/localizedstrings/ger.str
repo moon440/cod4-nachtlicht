@@ -1,0 +1,70 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Text all missions of the German campaign share."
+
+REFERENCE           HINT_RADIO
+LANG_ENGLISH        "Press^3 &&1 ^7to switch the radio on or off"
+
+REFERENCE           HINT_FILE
+LANG_ENGLISH        "Press^3 &&1 ^7to read the papers"
+
+REFERENCE           PAPERS
+LANG_ENGLISH        "Papers"
+
+REFERENCE           FILE_FOUND
+LANG_ENGLISH        "You can hold time back a second longer."
+
+REFERENCE           BLITZGEWEHR
+LANG_ENGLISH        "Blitzgewehr"
+
+REFERENCE           KELLER
+LANG_ENGLISH        "Keller"
+
+REFERENCE           L_SLIP_1
+LANG_ENGLISH        "Since the Bell, the second hand of my watch stops when I hold my breath."
+
+REFERENCE           L_SLIP_2
+LANG_ENGLISH        "Press ^3X^7 to hold time back. The blue bar is what is left of it."
+
+REFERENCE           HINT_HIDDEN
+LANG_ENGLISH        "Press^3 &&1 ^7to push against the wall"
+
+REFERENCE           ROOM_FOUND
+LANG_ENGLISH        "Time comes back to you two seconds sooner."
+
+REFERENCE           L_CHALK
+LANG_ENGLISH        "A chalk K on the wall, in my own hand. When I breathe out it is gone."
+
+REFERENCE           L_COMMISSAR
+LANG_ENGLISH        "Their commissar is down! Look at them run!"
+
+REFERENCE           TALLY_KILLS
+LANG_ENGLISH        "Soviets shot: &&1"
+
+REFERENCE           TALLY_PAPERS
+LANG_ENGLISH        "Papers found: &&1"
+
+REFERENCE           TALLY_ROOMS
+LANG_ENGLISH        "Hidden rooms: &&1"
+
+REFERENCE           TALLY_OF
+LANG_ENGLISH        "of &&1"
+
+REFERENCE           TALLY_MINUTES
+LANG_ENGLISH        "Minutes: &&1"
+
+REFERENCE           QUIET_PISTOL
+LANG_ENGLISH        "Quiet pistol"
+
+REFERENCE           SEEN_BAR
+LANG_ENGLISH        "The bar above: how sure they are of you. Keep low, and hide the dead."
+
+REFERENCE           SEEN_HUNT
+LANG_ENGLISH        "They hunt you. Get out of their sight and into the dark, until the red bar is empty."
+
+REFERENCE           SEEN_LOST
+LANG_ENGLISH        "They have lost you."
+
+REFERENCE           TALLY_ALL
+LANG_ENGLISH        "Nothing escaped you."

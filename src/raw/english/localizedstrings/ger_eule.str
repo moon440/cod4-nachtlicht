@@ -1,0 +1,156 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+VERSION             "1"
+CONFIG              ""
+FILENOTES           "Mission 1 of the German campaign. The people and the detachment are invented."
+
+REFERENCE           INTRO_TITLE
+LANG_ENGLISH        "The Dig"
+
+REFERENCE           INTRO_PLACE
+LANG_ENGLISH        "Owl Mountains, Silesia - November 1938"
+
+REFERENCE           INTRO_WHO
+LANG_ENGLISH        "Feldwebel Anton Keller, Detachment Nachtlicht"
+
+REFERENCE           START_YARD
+LANG_ENGLISH        "Yard"
+
+REFERENCE           START_ADIT
+LANG_ENGLISH        "Adit"
+
+REFERENCE           START_CHARGES
+LANG_ENGLISH        "Charges"
+
+REFERENCE           START_BELL
+LANG_ENGLISH        "Cavern"
+
+REFERENCE           START_CHASE
+LANG_ENGLISH        "Chase"
+
+REFERENCE           OBJ_QUIET
+LANG_ENGLISH        "Get into the mountain unseen."
+
+REFERENCE           OBJ_CHASE
+LANG_ENGLISH        "Stop the commissar before he gets away."
+
+REFERENCE           OBJ_DISC
+LANG_ENGLISH        "Take what he stole."
+
+REFERENCE           FUSES
+LANG_ENGLISH        "The fuses burn: "
+
+REFERENCE           TRUCK
+LANG_ENGLISH        "His truck leaves in: "
+
+REFERENCE           BURIED
+LANG_ENGLISH        "The charges went off. Cut all three fuses in time, or let nobody see you."
+
+REFERENCE           GONE
+LANG_ENGLISH        "The commissar got away with the disc."
+
+REFERENCE           L_QUIET
+LANG_ENGLISH        "You go alone, Keller. The knife, or the quiet pistol. One loud shot and the whole mountain is awake."
+
+REFERENCE           L_ALARM
+LANG_ENGLISH        "They have seen you! So be it. Everybody forward!"
+
+REFERENCE           L_UNSEEN
+LANG_ENGLISH        "Nobody saw me. I know when each of them will turn his head. How do I know that?"
+
+REFERENCE           L_LIT
+LANG_ENGLISH        "They are lighting the fuses! Keller, cut them, we hold these off!"
+
+REFERENCE           L_RUN
+LANG_ENGLISH        "You are the fastest of us, Keller. Run! We stay with the machine."
+
+REFERENCE           L_DISC
+LANG_ENGLISH        "It is cold as ice. And back in the mountain the Bell begins to hum, as if I had called it."
+
+REFERENCE           OBJ_HUT
+LANG_ENGLISH        "Reach the guard hut."
+
+REFERENCE           OBJ_SHAFT
+LANG_ENGLISH        "Go down into the mountain."
+
+REFERENCE           OBJ_CHARGE_1
+LANG_ENGLISH        "Cut the fuse in the gallery."
+
+REFERENCE           OBJ_CHARGE_2
+LANG_ENGLISH        "Cut the fuse in the store."
+
+REFERENCE           OBJ_CHARGE_3
+LANG_ENGLISH        "Cut the fuse in the site office."
+
+REFERENCE           OBJ_DOCTOR
+LANG_ENGLISH        "Find whoever runs this place."
+
+REFERENCE           HINT_FUSE
+LANG_ENGLISH        "Press^3 &&1 ^7to cut the fuse"
+
+REFERENCE           REUTER
+LANG_ENGLISH        "Captain Reuter"
+
+REFERENCE           LINDNER
+LANG_ENGLISH        "Lindner"
+
+REFERENCE           HALVARD
+LANG_ENGLISH        "Dr. Halvard"
+
+REFERENCE           KELLER
+LANG_ENGLISH        "Keller"
+
+REFERENCE           L_WAKE_1
+LANG_ENGLISH        "Keller! On your feet. Count the men, then tell me where Berlin went."
+
+REFERENCE           L_WAKE_2
+LANG_ENGLISH        "I know that ridge. My father cut timber here. These are the Owl Mountains."
+
+REFERENCE           L_HUT_1
+LANG_ENGLISH        "Bread on the table, still soft. No guards. Felt boots in the snow outside, and not ours."
+
+REFERENCE           L_HUT_2
+LANG_ENGLISH        "November 1938. Both my brothers are alive today."
+
+REFERENCE           L_HUT_3
+LANG_ENGLISH        "Russian voices, down at the dig. So Moscow did not learn of it last winter. They always knew."
+
+REFERENCE           L_ADIT
+LANG_ENGLISH        "They are pulling back into the mountain. After them, before they shut the door behind them."
+
+REFERENCE           L_CHARGES
+LANG_ENGLISH        "Powder against the pillars. They cannot carry it off, so they mean to bury it. Cut the fuses!"
+
+REFERENCE           L_FILE_1
+LANG_ENGLISH        "Guard book, one day ahead: 'Four of ours will come down from the trees. Leave bread.' Signed: Keller."
+
+REFERENCE           L_FILE_2
+LANG_ENGLISH        "Costs of the dig, paid from Zurich. First payment: March 1929. Nobody was digging here in 1929."
+
+REFERENCE           L_DOC_1
+LANG_ENGLISH        "Stay where you are! Nobody knows of this place. Who sent you?"
+
+REFERENCE           L_DOC_2
+LANG_ENGLISH        "You did, Doctor. In a little over six years."
+
+REFERENCE           L_DOC_3
+LANG_ENGLISH        "When we broke through the rock it was already turning."
+
+REFERENCE           L_DOC_3B
+LANG_ENGLISH        "And a man lay beside it, frozen. He had been there longer than the forest above us."
+
+REFERENCE           L_DOC_4
+LANG_ENGLISH        "He wore a disc around his neck. Their commissar tore it from my hand, just now. The north tunnel!"
+
+REFERENCE           L_DOC_5
+LANG_ENGLISH        "Keller, Anton. That is my number. That is my number!"
+
+REFERENCE           L_END_1
+LANG_ENGLISH        "No snow this time. White lamps, rails, and a siren."
+
+REFERENCE           L_END_2
+LANG_ENGLISH        "A shift plan on the wall. Works Nordlicht. August 1944."
+
+REFERENCE           L_ROOM
+LANG_ENGLISH        "A clock, still going. On the wall, in chalk, in my writing: 'Not yet.' I have never been here."
+
+ENDMARKER
